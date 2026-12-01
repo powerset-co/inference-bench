@@ -28,7 +28,7 @@ providers, not model intelligence.
 
 <img src="results/charts/caching.svg" alt="caching" width="100%">
 
-<sub>Last 30 days of runs: 2026-11-09 to 2026-11-11. Data: [summary](results/summary.csv), [raw results](results/).</sub>
+<sub>Last 30 days of runs: 2026-11-09 to 2026-12-01. Data: [summary](results/summary.csv), [raw results](results/).</sub>
 <!-- results:end -->
 
 ## Methodology
